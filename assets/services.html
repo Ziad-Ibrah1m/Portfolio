@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ziad Ibrahim's services in Java, Flutter, and web development"
+    />
+    <title>Ziad Ibrahim - Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .service-card {
+        transition: all 0.3s ease;
+        border: 1px solid transparent;
+      }
+      .service-card:hover {
+        transform: scale(1.05);
+        background: linear-gradient(to right, #2dd4bf, #06b6d4);
+        border-color: #2dd4bf;
+        box-shadow: 0 4px 20px rgba(45, 212, 191, 0.3);
+      }
+    </style>
+  </head>
+  <body class="bg-gray-900 text-white flex flex-col min-h-screen">
+    <!-- Navbar -->
+    <nav class="bg-gray-800 shadow-lg sticky top-0 z-10">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex justify-between items-center"
+      >
+        <h1 class="text-3xl sm:text-4xl font-extrabold">Ziad Ibrahim</h1>
+        <div class="space-x-3 sm:space-x-6 text-lg sm:text-xl">
+          <a
+            href="../index.html"
+            class="text-teal-400 hover:text-teal-300 hover:bg-teal-900 px-4 py-2 rounded-md transition"
+            >Home</a
+          >
+          <a
+            href="about.html"
+            class="text-teal-400 hover:text-teal-300 hover:bg-teal-900 px-4 py-2 rounded-md transition"
+            >About</a
+          >
+          <a
+            href="skills.html"
+            class="text-teal-400 hover:text-teal-300 hover:bg-teal-900 px-4 py-2 rounded-md transition"
+            >Skills</a
+          >
+          <a
+            href="projects.html"
+            class="text-teal-400 hover:text-teal-300 hover:bg-teal-900 px-4 py-2 rounded-md transition"
+            >Projects</a
+          >
+          <a
+            href="services.html"
+            class="text-teal-400 hover:text-teal-300 hover:bg-teal-900 px-4 py-2 rounded-md transition"
+            >Services</a
+          >
+          <a
+            href="contact.html"
+            class="text-teal-400 hover:text-teal-300 hover:bg-teal-900 px-4 py-2 rounded-md transition"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Services Section -->
+    <section
+      id="services"
+      class="flex-1 flex items-center justify-center py-12 sm:py-24"
+    >
+      <div
+        class="max-w-full sm:max-w-4xl lg:max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"
+      >
+        <h2
+          class="text-4xl sm:text-5xl font-extrabold mb-8 sm:mb-10 text-center sm:text-left shadow-sm"
+        >
+          Services
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-10">
+          <div
+            class="service-card bg-gray-800 p-8 sm:p-10 rounded-lg shadow-md max-w-md mx-auto sm:mx-0"
+          >
+            <div class="flex items-center mb-4">
+              <!-- Software Development Icon (Heroicons: Cog) -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-8 w-8 text-teal-400 mr-3"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M11.25 2.25c.38-1.02 1.62-1.02 2 0l.47 1.26a1 1 0 001.18.64l1.36-.36c1.06-.28 1.92.86 1.36 1.78l-.77 1.21a1 1 0 00.21 1.32l1.03.8c.86.67.86 1.97 0 2.64l-1.03.8a1 1 0 00-.21 1.32l.77 1.21c.56.92-.3 2.06-1.36 1.78l-1.36-.36a1 1 0 00-1.18.64l-.47 1.26c-.38 1.02-1.62 1.02-2 0l-.47-1.26a1 1 0 00-1.18-.64l-1.36.36c-1.06.28-1.92-.86-1.36-1.78l.77-1.21a1 1 0 00-.21-1.32l-1.03-.8c-.86-.67-.86-1.97 0-2.64l1.03-.8a1 1 0 00.21-1.32l-.77-1.21c-.56-.92.3-2.06 1.36-1.78l1.36.36a1 1 0 001.18-.64l.47-1.26z"
+                />
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="3"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  fill="none"
+                />
+              </svg>
+              <h3 class="text-2xl sm:text-3xl font-semibold shadow-sm">
+                Software Development
+              </h3>
+            </div>
+            <p class="mb-6 text-xl sm:text-2xl">
+              Building robust and secure applications using Java, with expertise
+              in OOP and data structures. Specializing in custom solutions like
+              encryption tools (e.g., RSA algorithm).
+            </p>
+            <a href="contact.html">Contact for Details</a>
+          </div>
+          <div
+            class="service-card bg-gray-800 p-8 sm:p-10 rounded-lg shadow-md max-w-md mx-auto sm:mx-0"
+          >
+            <div class="flex items-center mb-4">
+              <!-- Mobile App Development Icon (Heroicons: Device Mobile) -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-8 w-8 text-purple-400 mr-3"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <rect
+                  x="7"
+                  y="2"
+                  width="10"
+                  height="20"
+                  rx="2"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  fill="none"
+                />
+                <circle cx="12" cy="18" r="1" fill="currentColor" />
+              </svg>
+              <h3 class="text-2xl sm:text-3xl font-semibold shadow-sm">
+                Mobile App Development
+              </h3>
+            </div>
+            <p class="mb-6 text-xl sm:text-2xl">
+              Creating cross-platform mobile applications with Flutter, focusing
+              on user-friendly interfaces and efficient performance for iOS and
+              Android.
+            </p>
+            <a href="contact.html">Contact for Details</a>
+          </div>
+          <div
+            class="service-card bg-gray-800 p-8 sm:p-10 rounded-lg shadow-md max-w-md mx-auto sm:mx-0"
+          >
+            <div class="flex items-center mb-4">
+              <!-- Web Development Icon (Heroicons: Code Brackets) -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-8 w-8 text-blue-400 mr-3"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M16 18l6-6-6-6M8 6l-6 6 6 6"
+                />
+              </svg>
+              <h3 class="text-2xl sm:text-3xl font-semibold shadow-sm">
+                Web Development
+              </h3>
+            </div>
+            <p class="mb-6 text-xl sm:text-2xl">
+              Designing and developing responsive websites using HTML, CSS, and
+              JavaScript, with a focus on accessibility and modern design (e.g.,
+              Muslim Daily Azkar web app).
+            </p>
+            <a href="contact.html">Contact for Details</a>
+          </div>
+          <div
+            class="service-card bg-gray-800 p-8 sm:p-10 rounded-lg shadow-md max-w-md mx-auto sm:mx-0"
+          >
+            <div class="flex items-center mb-4">
+              <!-- Technical Consulting Icon (Heroicons: Academic Cap) -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-8 w-8 text-yellow-400 mr-3"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 14l9-5-9-5-9 5 9 5zm0 0v6"
+                />
+              </svg>
+              <h3 class="text-2xl sm:text-3xl font-semibold shadow-sm">
+                Technical Consulting
+              </h3>
+            </div>
+            <p class="mb-6 text-xl sm:text-2xl">
+              Offering problem-solving and leadership expertise to guide teams
+              or individuals in tackling complex technical challenges, from
+              algorithm design to project planning.
+            </p>
+            <a href="contact.html">Contact for Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-8 mt-auto">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-lg sm:text-xl"
+      >
+        <p>&copy; 2025 Ziad Ibrahim. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
